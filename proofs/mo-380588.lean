@@ -6,4 +6,4 @@ import OMAStatements.S_mo_380588
 -- Prove EXACTLY this target. No sorry, no axiom, no native_decide.
 
 theorem OMA.solution : type_of% @OMA.S_mo_380588.main := by
-  simp
+    simp
